@@ -157,7 +157,7 @@ const dishes = [
         category: "starter",
         kind: "veg",
         count: "170 г",
-        image: "salads_starters/frenchfries1.jpg"
+        image: "salads_starters/frenchfries2.jpg"
     },
     {
         keyword: "large-fries",
@@ -166,7 +166,7 @@ const dishes = [
         category: "starter",
         kind: "veg",
         count: "250 г",
-        image: "salads_starters/frenchfries2.jpg"
+        image: "salads_starters/frenchfries1.jpg"
     },
 
     // напитки
