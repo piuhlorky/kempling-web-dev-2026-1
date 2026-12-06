@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <!-- задаём ширину страницы и масштаб на телефоне -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Оформить заказ</title>
+    <!-- подключаем шрифт и стили страницы -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;700&amp;display=swap">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="menu.css">
+</head>
+<body>
+    <header>
+        <h1>Ланч в офис — обеды с доставкой</h1>
+        <nav>
+            <a href="index.html">Главная</a>
+            <!-- отмечаем текущую страницу -->
+            <a href="menu.html">Собрать ланч</a>
+            <a href="checkout.html" class="active" aria-current="page">Оформить заказ</a>
+            <a href="orders.html">Заказы</a>
+            <a href="#contacts">Контакты</a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- СОСТАВ ЗАКАЗА И КАРТОЧКИ ДЛЯ УДАЛЕНИЯ -->
+        <section>
+            <h2>Состав заказа</h2>
+            <p id="checkout-status" role="status">Загружаем состав заказа…</p>
+            <p id="checkout-empty" hidden>
+                Ничего не выбрано. Чтобы добавить блюда в заказ, перейдите на страницу
+                <a href="menu.html">Собрать ланч</a>.
+            </p>
+            <div class="dish-grid" id="checkout-grid"></div>
+        </section>
+
+        <!-- ПОДКЛЮЧЕНИЕ К УЧЕБНОМУ API -->
+        <p id="api-mode" class="api-mode" role="status"></p>
+        <details class="api-settings">
+            <summary>Настройки подключения к API Политеха</summary>
+            <form id="api-settings">
+                <label for="api-key">Личный ключ API</label>
+                <input id="api-key" type="password" autocomplete="off" required>
+                <button type="submit">Подключить</button>
+                <button type="button" id="use-demo-api">Учебный режим</button>
+            </form>
+        </details>
+
+        <!-- ФОРМА ЗАКАЗА -->
+        <section class="order-section">
+            <h2>Оформление заказа</h2>
+    
+            <!-- данные формы отправит скрипт через fetch -->
+            <form id="checkout-form" method="post">
+                <!-- блок с содержимым заказа -->
+                <div class="order-details">
+                    <h3>Ваш заказ</h3>
+    
+                    <!-- показываем по строке для каждой категории -->
+                    <div id="selected-dishes">
+                        <h4>Суп</h4>
+                        <p id="selected-soup">Блюдо не выбрано</p>
+    
+                        <h4>Главное блюдо</h4>
+                        <p id="selected-main">Блюдо не выбрано</p>
+    
+                        <h4>Салат или стартер</h4>
+                        <p id="selected-starter">Блюдо не выбрано</p>
+    
+                        <h4>Напиток</h4>
+                        <p id="selected-drink">Напиток не выбран</p>
+    
+                        <h4>Десерт</h4>
+                        <p id="selected-dessert">Блюдо не выбрано</p>
+                    </div>
+    
+                    <!-- сумма выбранных блюд -->
+                    <div id="order-total">
+                        <h4>Стоимость заказа</h4>
+                        <p id="total-price">0 ₽</p>
+                    </div>
+    
+                    <label for="order-comment">Комментарий к заказу</label>
+                    <textarea id="order-comment" name="comment" rows="4"></textarea>
+                </div>
+    
+                <div class="customer-details">
+                    <h3>Ваши данные</h3>
+                    <label for="customer-name">Имя</label>
+                    <input type="text" id="customer-name" name="full_name" required>
+    
+                    <label for="customer-email">Email</label>
+                    <input type="email" id="customer-email" name="email" required>
+                    <input type="checkbox" id="subscribe" name="subscribe" value="1" checked>
+                    <label for="subscribe">Подписаться на рассылку</label>
+                    <label for="customer-phone">Телефон</label>
+                    <input type="tel" id="customer-phone" name="phone" required>
+    
+                    <label for="delivery-address">Адрес доставки</label>
+                    <input type="text" id="delivery-address" name="delivery_address" required>
+                    <fieldset>
+                        <legend>Когда доставить?</legend>
+    
+                        <input type="radio" id="delivery-asap" name="delivery_type" value="now" required>
+                        <label for="delivery-asap">Как можно скорее</label>
+    
+                        <input type="radio" id="delivery-scheduled" name="delivery_type" value="by_time">
+                        <label for="delivery-scheduled">К указанному времени</label>
+                    </fieldset>
+    
+                    <label for="delivery-time">Время доставки</label>
+                    <input type="time" id="delivery-time" name="delivery_time" min="07:00" max="23:00" step="300">
+                    <button type="reset">Сбросить</button>
+                    <button type="submit" disabled>Отправить</button>
+                </div>
+            </form>
+        </section>
+    </main>
+
+    <!-- цель ссылки «Контакты» -->
+    <footer id="contacts">
+        <h2>Контакты</h2>
+        <p><a href="mailto:hello@example.com">hello@example.com</a></p>
+    </footer>
+    <script src="api.js"></script>
+    <script src="cart.js"></script>
+    <script src="render-menu.js"></script>
+    <script src="order-validation.js"></script>
+    <script src="delivery.js"></script>
+    <script src="checkout.js"></script>
+</body>
+</html>

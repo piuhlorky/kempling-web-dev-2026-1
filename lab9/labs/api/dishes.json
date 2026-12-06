@@ -1,0 +1,302 @@
+[
+    {
+        "keyword": "mushroom-soup",
+        "name": "Грибной суп-пюре",
+        "price": 190,
+        "category": "soup",
+        "kind": "veg",
+        "count": "330 г",
+        "image": "soups/mushroom-cream-soup.jpg",
+        "id": 1
+    },
+    {
+        "keyword": "tomato-soup",
+        "name": "Томатный суп",
+        "price": 180,
+        "category": "soup",
+        "kind": "veg",
+        "count": "300 г",
+        "image": "soups/tomato-soup.jpg",
+        "id": 2
+    },
+    {
+        "keyword": "chicken-noodle-soup",
+        "name": "Куриный суп с лапшой",
+        "price": 210,
+        "category": "soup",
+        "kind": "meat",
+        "count": "350 г",
+        "image": "soups/chicken-noodle-soup.jpg",
+        "id": 3
+    },
+    {
+        "keyword": "norwegian-soup",
+        "name": "Норвежский суп",
+        "price": 270,
+        "category": "soup",
+        "kind": "fish",
+        "count": "330 г",
+        "image": "soups/norwegian_soup.jpg",
+        "id": 4
+    },
+    {
+        "keyword": "tom-yum",
+        "name": "Том ям с креветками",
+        "price": 650,
+        "category": "soup",
+        "kind": "fish",
+        "count": "500 г",
+        "image": "soups/tomyum.jpg",
+        "id": 5
+    },
+    {
+        "keyword": "ramen",
+        "name": "Рамен",
+        "price": 375,
+        "category": "soup",
+        "kind": "meat",
+        "count": "425 г",
+        "image": "soups/ramen.jpg",
+        "id": 6
+    },
+    {
+        "keyword": "chicken-with-rice",
+        "name": "Курица с рисом",
+        "price": 320,
+        "category": "main",
+        "kind": "meat",
+        "count": "300 г",
+        "image": "main_course/chicken-with-rice.jpg",
+        "id": 7
+    },
+    {
+        "keyword": "buckwheat-with-mushrooms",
+        "name": "Гречка с грибами",
+        "price": 250,
+        "category": "main",
+        "kind": "veg",
+        "count": "280 г",
+        "image": "main_course/buckwheat-with-mushrooms.jpg",
+        "id": 8
+    },
+    {
+        "keyword": "pasta-with-vegetables",
+        "name": "Паста с овощами",
+        "price": 290,
+        "category": "main",
+        "kind": "veg",
+        "count": "310 г",
+        "image": "main_course/pasta-with-vegetables.jpg",
+        "id": 9
+    },
+    {
+        "keyword": "shrimp-pasta",
+        "name": "Паста с креветками",
+        "price": 340,
+        "category": "main",
+        "kind": "fish",
+        "count": "280 г",
+        "image": "main_course/shrimppasta.jpg",
+        "id": 10
+    },
+    {
+        "keyword": "fish-with-rice",
+        "name": "Рыба с рисом",
+        "price": 420,
+        "category": "main",
+        "kind": "fish",
+        "count": "300 г",
+        "image": "main_course/fishrice.jpg",
+        "id": 11
+    },
+    {
+        "keyword": "chicken-cutlets",
+        "name": "Куриные котлеты с пюре",
+        "price": 290,
+        "category": "main",
+        "kind": "meat",
+        "count": "320 г",
+        "image": "main_course/chickencutletsandmashedpotatoes.jpg",
+        "id": 12
+    },
+    {
+        "keyword": "tuna-salad",
+        "name": "Салат с тунцом",
+        "price": 480,
+        "category": "starter",
+        "kind": "fish",
+        "count": "250 г",
+        "image": "salads_starters/tunasalad.jpg",
+        "id": 13
+    },
+    {
+        "keyword": "caesar",
+        "name": "Цезарь с курицей",
+        "price": 370,
+        "category": "starter",
+        "kind": "meat",
+        "count": "220 г",
+        "image": "salads_starters/caesar.jpg",
+        "id": 14
+    },
+    {
+        "keyword": "caprese",
+        "name": "Капрезе",
+        "price": 350,
+        "category": "starter",
+        "kind": "veg",
+        "count": "200 г",
+        "image": "salads_starters/caprese.jpg",
+        "id": 15
+    },
+    {
+        "keyword": "egg-salad",
+        "name": "Салат с яйцом",
+        "price": 250,
+        "category": "starter",
+        "kind": "veg",
+        "count": "230 г",
+        "image": "salads_starters/saladwithegg.jpg",
+        "id": 16
+    },
+    {
+        "keyword": "small-fries",
+        "name": "Картофель фри с кетчупом",
+        "price": 170,
+        "category": "starter",
+        "kind": "veg",
+        "count": "170 г",
+        "image": "salads_starters/frenchfries2.jpg",
+        "id": 17
+    },
+    {
+        "keyword": "large-fries",
+        "name": "Картофель фри с соусом",
+        "price": 220,
+        "category": "starter",
+        "kind": "veg",
+        "count": "250 г",
+        "image": "salads_starters/frenchfries1.jpg",
+        "id": 18
+    },
+    {
+        "keyword": "berry-mors",
+        "name": "Ягодный морс",
+        "price": 110,
+        "category": "drink",
+        "kind": "cold",
+        "count": "250 мл",
+        "image": "beverages/berry-mors.jpg",
+        "id": 19
+    },
+    {
+        "keyword": "black-tea",
+        "name": "Чёрный чай",
+        "price": 90,
+        "category": "drink",
+        "kind": "hot",
+        "count": "300 мл",
+        "image": "beverages/black-tea.jpg",
+        "id": 20
+    },
+    {
+        "keyword": "homemade-lemonade",
+        "name": "Домашний лимонад",
+        "price": 130,
+        "category": "drink",
+        "kind": "cold",
+        "count": "300 мл",
+        "image": "beverages/homemade-lemonade.jpg",
+        "id": 21
+    },
+    {
+        "keyword": "orange-juice",
+        "name": "Апельсиновый сок",
+        "price": 150,
+        "category": "drink",
+        "kind": "cold",
+        "count": "300 мл",
+        "image": "beverages/orangejuice.jpg",
+        "id": 22
+    },
+    {
+        "keyword": "green-tea",
+        "name": "Зелёный чай",
+        "price": 100,
+        "category": "drink",
+        "kind": "hot",
+        "count": "300 мл",
+        "image": "beverages/greentea.jpg",
+        "id": 23
+    },
+    {
+        "keyword": "cappuccino",
+        "name": "Капучино",
+        "price": 170,
+        "category": "drink",
+        "kind": "hot",
+        "count": "250 мл",
+        "image": "beverages/cappuccino.jpg",
+        "id": 24
+    },
+    {
+        "keyword": "baklava",
+        "name": "Пахлава",
+        "price": 220,
+        "category": "dessert",
+        "kind": "medium",
+        "count": "300 г",
+        "image": "desserts/baklava.jpg",
+        "id": 25
+    },
+    {
+        "keyword": "cheesecake",
+        "name": "Чизкейк",
+        "price": 240,
+        "category": "dessert",
+        "kind": "small",
+        "count": "125 г",
+        "image": "desserts/checheesecake.jpg",
+        "id": 26
+    },
+    {
+        "keyword": "chocolate-cheesecake",
+        "name": "Шоколадный чизкейк",
+        "price": 260,
+        "category": "dessert",
+        "kind": "small",
+        "count": "125 г",
+        "image": "desserts/chocolatecheesecake.jpg",
+        "id": 27
+    },
+    {
+        "keyword": "six-donuts",
+        "name": "Пончики, 6 шт.",
+        "price": 650,
+        "category": "dessert",
+        "kind": "large",
+        "count": "700 г",
+        "image": "desserts/donuts.jpg",
+        "id": 28
+    },
+    {
+        "keyword": "three-donuts",
+        "name": "Пончики, 3 шт.",
+        "price": 410,
+        "category": "dessert",
+        "kind": "medium",
+        "count": "350 г",
+        "image": "desserts/donuts2.jpg",
+        "id": 29
+    },
+    {
+        "keyword": "chocolate-cake",
+        "name": "Шоколадный торт",
+        "price": 270,
+        "category": "dessert",
+        "kind": "small",
+        "count": "140 г",
+        "image": "desserts/chocolatecake.jpg",
+        "id": 30
+    }
+]

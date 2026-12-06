@@ -1,0 +1,355 @@
+/* сетка из трёх равных колонок, 1fr - доля места */
+.dish-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+}
+
+/* флекс размещает содержимое карточки столбцом */
+.dish-card {
+    display: flex;
+    flex-direction: column;
+    padding: 30px 40px;
+    border: 2px solid transparent;
+    border-radius: 35px;
+    background-color: white;
+    cursor: pointer;
+    filter: drop-shadow(17px 19px 24px rgba(0, 0, 0, 0.13));
+}
+
+/* фото на всю ширину карточки с сохранением пропорций */
+.dish-card img {
+    width: 100%;
+    height: auto;
+    border-radius: 35px;
+}
+
+/* при наведении меняем цвет рамки без сдвига карточки */
+.dish-card:hover {
+    border-color: tomato;
+}
+/* кнопка внутри карточки */
+.dish-card button {
+    margin-top: 8px;
+    background-color: #f1eee9;
+    padding: 10px 30px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+/* меняем фон кнопки при наведении на карточку */
+.dish-card:hover button {
+    background-color: #e2dbd1;
+}
+/* прижимаем вес и кнопку к низу карточки */
+.dish-weight {
+    margin-top: auto;
+    color: #666;
+}
+/* до 800 px оставляем две колонки */
+@media (max-width: 800px) {
+    .dish-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* до 600 px оставляем одну колонку */
+@media (max-width: 600px) {
+    .dish-grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* центрируем заголовки на узком экране */
+    main h2 {
+        text-align: center;
+    }
+}
+
+/* увеличиваем цену и название */
+.dish-price, .dish-name {
+    font-size: 22px;
+}
+
+/* боковые отступы формы */
+.order-section {
+    padding: 0 16px;
+}
+
+/* две колонки формы */
+.order-section form {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 32px;
+}
+
+/* подписи в заказе на отдельных строках */
+.order-details label {
+    display: block;
+    margin-bottom: 6px;
+}
+
+.order-details select,
+.order-details textarea {
+    display: block;
+    width: 100%;
+    padding: 8px 12px;
+    margin-bottom: 16px;
+    font: inherit;
+}
+
+/* поля с данными покупателя */
+.customer-details > label:not([for="subscribe"]) {
+    display: block;
+    margin-bottom: 6px;
+}
+
+.customer-details input[type="text"],
+.customer-details input[type="email"],
+.customer-details input[type="tel"],
+.customer-details input[type="time"] {
+    display: block;
+    width: 100%;
+    padding: 8px 12px;
+    margin-bottom: 16px;
+    font: inherit;
+}
+/* кнопки формы */
+.customer-details button {
+    padding: 10px 16px;
+    border: 1px solid #262626;
+    border-radius: 6px;
+    background-color: white;
+    color: #262626;
+    font: inherit;
+    cursor: pointer;
+}
+
+/* выделяем кнопку отправки */
+.customer-details button[type="submit"] {
+    background-color: #262626;
+    color: white;
+}
+
+
+/* одна колонка формы на узком экране */
+@media (max-width: 600px) {
+    .order-section form {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+}
+/* рамка выбранного блюда */
+.dish-card.selected {
+    border-color: tomato;
+}
+
+/* ставим кнопки фильтров в ряд с переносом */
+.filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+/* оформление кнопок фильтра */
+.filters button {
+    font: inherit;
+    color: #24553e;
+    background-color: transparent;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+/* подсветка при наведении */
+.filters button:hover {
+    background-color: #e4f1e7;
+}
+
+/* ПОДСВЕТКА АКТИВНОГО ФИЛЬТРА */
+.filters button.active {
+    background-color: #e4f1e7;
+}
+/* СКРЫТИЕ КАРТОЧЕК ПО ФИЛЬТРУ */
+/* переопределяем display: flex у карточки с отметкой hidden */
+.dish-card[hidden] {
+    display: none;
+}
+
+/* СЕТКА КОМБО И РАСПОЛОЖЕНИЕ БЛЮД */
+.combo-section {
+    margin-bottom: 36px;
+    text-align: center;
+}
+
+.combo-section h2 {
+    margin-bottom: 32px;
+}
+
+.combo-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 28px 16px;
+}
+
+/* блюда внутри варианта идут рядом */
+.combo {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+}
+
+/* внутри блюда фото стоит над подписью */
+.combo-dish {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    min-width: 0;
+}
+
+.combo-dish img {
+    width: 56px;
+    max-width: 100%;
+    height: auto;
+    transition: transform 0.2s;
+}
+
+/* ПОДЪЁМ И УВЕЛИЧЕНИЕ ИКОНКИ ПРИ НАВЕДЕНИИ */
+/* translateY с минусом поднимает иконку, scale увеличивает её */
+.combo-dish img:hover {
+    transform: translateY(-6px) scale(1.1);
+}
+
+/* ПОЯСНЕНИЕ К ДЕСЕРТУ НА ДВА ПУНКТА МЕНЬШЕ */
+.combo-dish small {
+    font-size: calc(1em - 2pt);
+    font-style: italic;
+}
+
+@media (max-width: 950px) {
+    .combo-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    .combo-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .combo {
+        gap: 8px;
+    }
+}
+
+/* УВЕДОМЛЕНИЕ ПО ЦЕНТРУ ПОВЕРХ СТРАНИЦЫ */
+.order-notice {
+    position: fixed;
+    inset: 0;
+    width: 420px;
+    max-width: calc(100% - 32px);
+    margin: auto;
+    padding: 32px 24px 24px;
+    border: 1px solid #262626;
+    background-color: white;
+    color: #262626;
+    text-align: center;
+}
+
+.order-notice::backdrop {
+    background-color: transparent;
+}
+
+.order-notice p {
+    margin: 0 0 24px;
+}
+
+.order-notice button {
+    padding: 8px 26px;
+    border: 1px solid #262626;
+    border-radius: 12px;
+    font: inherit;
+    color: #262626;
+    background-color: white;
+    cursor: pointer;
+}
+
+/* ПОДСВЕТКА КНОПКИ «ОКЕЙ» */
+.order-notice button:hover {
+    background-color: #262626;
+    color: white;
+}
+
+/* ПАНЕЛЬ ОФОРМЛЕНИЯ ЗАКРЕПЛЕНА ВНИЗУ МЕНЮ */
+.checkout-panel {
+    position: sticky;
+    bottom: 0;
+    z-index: 2;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-top: 24px;
+    padding: 14px 16px;
+    border: 1px solid #ded9d1;
+    border-radius: 12px 12px 0 0;
+    background-color: #f1eee9;
+}
+
+.checkout-panel[hidden] {
+    display: none;
+}
+
+.checkout-panel a {
+    padding: 8px 14px;
+    border-radius: 8px;
+    background-color: #262626;
+    color: white;
+}
+
+.checkout-panel a[aria-disabled="true"] {
+    background-color: #ddd9d2;
+    color: #565656;
+    cursor: default;
+}
+
+.order-section h2 {
+    text-align: center;
+}
+
+/* короткая настройка режима предусмотрена в оформлении и истории */
+.api-mode {
+    color: #555;
+    font-size: 15px;
+}
+
+.api-settings {
+    margin: 12px 0 24px;
+    font-size: 16px;
+}
+
+.api-settings summary {
+    cursor: pointer;
+}
+
+#api-settings {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    margin-top: 12px;
+}
+
+#api-settings input, #api-settings button {
+    max-width: 100%;
+    padding: 6px 10px;
+    font: inherit;
+}
+
+#checkout-empty a {
+    text-decoration: underline;
+}

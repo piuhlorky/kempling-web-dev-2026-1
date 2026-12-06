@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ланч в офис — доставка бизнес-ланчей по Москве</title>
+    <meta name="description" content="Соберите бизнес-ланч из любимых блюд и выберите время доставки по Москве.">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;700;800&amp;display=swap">
+    <!-- ПОДКЛЮЧЕНИЕ BOOTSTRAP 5 -->
+    <link rel="stylesheet" href="vendor/bootstrap.min.css">
+    <link rel="stylesheet" href="landing.css">
+</head>
+<body class="landing-page">
+    <header class="landing-header">
+        <nav class="container d-flex flex-wrap justify-content-between align-items-center gap-3 py-3" aria-label="Основная навигация">
+            <a class="landing-brand text-decoration-none" href="index.html">
+                Ланч в офис<span>.</span>
+            </a>
+            <div class="d-flex flex-wrap align-items-center gap-3 gap-lg-4">
+                <a class="landing-nav-link" href="#advantages">Преимущества</a>
+                <a class="landing-nav-link" href="#contacts">Контакты</a>
+                <a class="btn btn-outline-lunch rounded-pill px-3" href="menu.html">Собрать ланч</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- HERO: НАЗВАНИЕ, ОПИСАНИЕ И ФОТО ЛАНЧА -->
+        <section class="container landing-hero py-4 py-lg-5">
+            <!-- колонки bootstrap встают рядом на больших экранах -->
+            <div class="row align-items-center gx-lg-5 gy-4">
+                <div class="col-lg-5">
+                    <p class="landing-kicker mb-3">Ланч в офис · доставка по Москве</p>
+                    <h1 class="hero-title mb-4">Обед, который хочется<span> повторить.</span></h1>
+                    <p class="hero-description mb-4">Готовим бизнес-ланчи в день доставки. Выбирай любимые блюда и удобное время, а обед мы привезём прямо в офис.</p>
+                    <a class="btn btn-lunch rounded-pill px-4 py-2" href="menu.html">Собрать ланч <span aria-hidden="true">→</span></a>
+                </div>
+                <div class="col-lg-7">
+                    <img class="hero-image img-fluid w-100 rounded-4" src="lunch.jpg" alt="Разные блюда и напитки для обеда на одном столе" width="2560" height="1707" fetchpriority="high">
+                </div>
+            </div>
+        </section>
+
+        <!-- ПРЕИМУЩЕСТВА В СЕТКЕ BOOTSTRAP -->
+        <section class="container py-4 py-lg-5" id="advantages">
+            <h2 class="landing-heading mb-4">Почему заказывают у нас</h2>
+            <div class="row row-cols-1 row-cols-md-3 g-3">
+                <div class="col">
+                    <article class="advantage h-100 rounded-4 p-4">
+                        <h3 class="h5 mb-2">Готовим в день доставки</h3>
+                        <p class="mb-0">На обед привозим блюда, приготовленные в тот же день.</p>
+                    </article>
+                </div>
+                <div class="col">
+                    <article class="advantage h-100 rounded-4 p-4">
+                        <h3 class="h5 mb-2">Доставка к твоему времени</h3>
+                        <p class="mb-0">Можно заказать обед как можно скорее или выбрать время заранее.</p>
+                    </article>
+                </div>
+                <div class="col">
+                    <article class="advantage h-100 rounded-4 p-4">
+                        <h3 class="h5 mb-2">Ланч по твоему вкусу</h3>
+                        <p class="mb-0">В меню есть рыбные, мясные и вегетарианские блюда.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ПРИЗЫВ К ДЕЙСТВИЮ И ПЕРЕХОД В МЕНЮ -->
+        <section class="container py-4 py-lg-5">
+            <div class="landing-cta rounded-4 p-4 p-lg-5">
+                <div class="row align-items-center gy-3">
+                    <div class="col-lg-8">
+                        <h2 class="landing-heading mb-2">Что будет на обед?</h2>
+                        <p class="mb-0">Выбери одно из пяти комбо и добавь десерт, если хочется сладкого.</p>
+                    </div>
+                    <div class="col-lg-4 text-lg-end">
+                        <a class="btn btn-lunch-light rounded-pill px-4 py-2" href="menu.html">Перейти к меню <span aria-hidden="true">→</span></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- КОНТАКТЫ И ФОРМА ОБРАТНОЙ СВЯЗИ -->
+        <section class="container py-4 py-lg-5" id="contacts">
+            <div class="row gx-lg-5 gy-4">
+                <div class="col-lg-5">
+                    <h2 class="landing-heading mb-3">Напиши нам</h2>
+                    <p>Подскажем, как собрать ланч или выбрать время доставки.</p>
+                    <a id="contact-email" class="landing-email fw-semibold" href="mailto:hello@example.com">hello@example.com</a>
+                    <p class="mt-3 mb-0">Москва, доставка с 7:00 до 23:00</p>
+                </div>
+                <div class="col-lg-7">
+                    <form id="feedback-form" class="feedback-box rounded-4 p-4" action="mailto:hello@example.com" method="post" enctype="text/plain">
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <label class="form-label" for="feedback-name">Имя</label>
+                                <input class="form-control" id="feedback-name" name="name" autocomplete="name" required>
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label" for="feedback-email">Email</label>
+                                <input class="form-control" id="feedback-email" name="email" type="email" autocomplete="email" required>
+                            </div>
+                            <div class="col-12">
+                                <label class="form-label" for="feedback-message">Сообщение</label>
+                                <textarea class="form-control" id="feedback-message" name="message" rows="4" required></textarea>
+                            </div>
+                            <div class="col-12">
+                                <button class="btn btn-lunch rounded-pill px-4 py-2" type="submit">Открыть письмо</button>
+                                <p id="feedback-status" class="small mt-3 mb-0" role="status" hidden></p>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="landing-footer mt-4">
+        <div class="container py-3 d-flex align-items-center justify-content-between flex-wrap gap-2">
+            <span class="fw-semibold">Ланч в офис</span>
+            <a class="landing-nav-link" href="orders.html">История заказов</a>
+        </div>
+    </footer>
+    <script src="landing.js"></script>
+</body>
+</html>

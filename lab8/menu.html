@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <!-- задаём ширину страницы и масштаб на телефоне -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Собрать ланч</title>
+    <!-- подключаем шрифт и стили страницы -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;700&amp;display=swap">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="menu.css">
+</head>
+<body>
+    <header>
+        <h1>Ланч в офис — обеды с доставкой</h1>
+        <nav>
+            <a href="index.html">Главная</a>
+            <!-- отмечаем текущую страницу -->
+            <a href="menu.html" class="active" aria-current="page">Собрать ланч</a>
+            <a href="checkout.html">Оформить заказ</a>
+            <a href="#contacts">Контакты</a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- ПЯТЬ ДОСТУПНЫХ КОМБИНАЦИЙ ЛАНЧА -->
+        <section class="combo-section">
+            <h2>Доступные для заказа комбо</h2>
+            <div class="combo-grid">
+                <!-- вариант 1 -->
+                <div class="combo">
+                    <div class="combo-dish">
+                        <img src="icons/soup.png" alt="">
+                        <span>Суп</span>
+                    </div>
+                    <div class="combo-dish">
+                        <img src="icons/main.png" alt="">
+                        <span>Главное блюдо</span>
+                    </div>
+                    <div class="combo-dish">
+                        <img src="icons/salad.png" alt="">
+                        <span>Салат</span>
+                    </div>
+                    <div class="combo-dish">
+                        <img src="icons/drink.png" alt="">
+                        <span>Напиток</span>
+                    </div>
+                </div>
+
+                <!-- вариант 2 -->
+                <div class="combo">
+                    <div class="combo-dish">
+                        <img src="icons/soup.png" alt="">
+                        <span>Суп</span>
+                    </div>
+                    <div class="combo-dish">
+                        <img src="icons/main.png" alt="">
+                        <span>Главное блюдо</span>
+                    </div>
+                    <div class="combo-dish">
+                        <img src="icons/drink.png" alt="">
+                        <span>Напиток</span>
+                    </div>
+                </div>
+
+                <!-- вариант 3 -->
+                <div class="combo">
+                    <div class="combo-dish">
+                        <img src="icons/soup.png" alt="">
+                        <span>Суп</span>
+                    </div>
+                    <div class="combo-dish">
+                        <img src="icons/salad.png" alt="">
+                        <span>Салат</span>
+                    </div>
+                    <div class="combo-dish">
+                        <img src="icons/drink.png" alt="">
+                        <span>Напиток</span>
+                    </div>
+                </div>
+
+                <!-- вариант 4 -->
+                <div class="combo">
+                    <div class="combo-dish">
+                        <img src="icons/main.png" alt="">
+                        <span>Главное блюдо</span>
+                    </div>
+                    <div class="combo-dish">
+                        <img src="icons/salad.png" alt="">
+                        <span>Салат</span>
+                    </div>
+                    <div class="combo-dish">
+                        <img src="icons/drink.png" alt="">
+                        <span>Напиток</span>
+                    </div>
+                </div>
+
+                <!-- вариант 5 -->
+                <div class="combo">
+                    <div class="combo-dish">
+                        <img src="icons/main.png" alt="">
+                        <span>Главное блюдо</span>
+                    </div>
+                    <div class="combo-dish">
+                        <img src="icons/drink.png" alt="">
+                        <span>Напиток</span>
+                    </div>
+                </div>
+
+                <!-- ДЕСЕРТ МОЖНО ДОБАВИТЬ К ЛЮБОМУ КОМБО -->
+                <div class="combo">
+                    <div class="combo-dish">
+                        <img src="icons/dessert.png" alt="">
+                        <span>Десерт</span>
+                        <small>Можно добавить к любому заказу</small>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- СОСТОЯНИЕ ЗАГРУЗКИ МЕНЮ -->
+        <p id="menu-status" role="status">Загружаем меню…</p>
+
+        <section>
+            <h2>Выберите суп</h2>
+
+            <!-- КНОПКИ ФИЛЬТРОВ -->
+            <!-- data-kind - тип блюда, data-category - раздел меню -->
+            <div class="filters" data-category="soup">
+                <button type="button" data-kind="fish">рыбный</button>
+                <button type="button" data-kind="meat">мясной</button>
+                <button type="button" data-kind="veg">вегетарианский</button>
+            </div>
+
+            <!-- сюда скрипт вставит супы -->
+            <div class="dish-grid" id="soup-grid"></div>
+        </section>
+
+        <section>
+            <h2>Выберите главное блюдо</h2>
+
+            <!-- фильтры главных блюд -->
+            <div class="filters" data-category="main">
+                <button type="button" data-kind="fish">рыбное</button>
+                <button type="button" data-kind="meat">мясное</button>
+                <button type="button" data-kind="veg">вегетарианское</button>
+            </div>
+
+            <!-- сюда скрипт вставит главные блюда -->
+            <div class="dish-grid" id="main-grid"></div>
+        </section>
+
+        <!-- НОВЫЕ РАЗДЕЛЫ МЕНЮ -->
+        <section>
+            <h2>Выберите салат или стартер</h2>
+
+            <div class="filters" data-category="starter">
+                <button type="button" data-kind="fish">рыбный</button>
+                <button type="button" data-kind="meat">мясной</button>
+                <button type="button" data-kind="veg">вегетарианский</button>
+            </div>
+
+            <div class="dish-grid" id="starter-grid"></div>
+        </section>
+
+        <section>
+            <h2>Выберите напиток</h2>
+
+            <!-- фильтры напитков -->
+            <div class="filters" data-category="drink">
+                <button type="button" data-kind="cold">холодный</button>
+                <button type="button" data-kind="hot">горячий</button>
+            </div>
+
+            <!-- сюда скрипт вставит напитки -->
+            <div class="dish-grid" id="drink-grid"></div>
+        </section>
+
+        <section>
+            <h2>Выберите десерт</h2>
+
+            <div class="filters" data-category="dessert">
+                <button type="button" data-kind="small">маленькая порция</button>
+                <button type="button" data-kind="medium">средняя порция</button>
+                <button type="button" data-kind="large">большая порция</button>
+            </div>
+
+            <div class="dish-grid" id="dessert-grid"></div>
+        </section>
+        <!-- ЗАКРЕПЛЁННАЯ ПАНЕЛЬ ПЕРЕХОДА К ОФОРМЛЕНИЮ -->
+        <div class="checkout-panel" id="checkout-panel" hidden>
+            <strong>Стоимость заказа: <span id="checkout-total">0 ₽</span></strong>
+            <a id="checkout-link" role="link" aria-disabled="true">Перейти к оформлению</a>
+        </div>
+    </main>
+
+    <!-- цель ссылки «Контакты» -->
+    <footer id="contacts">
+        <h2>Контакты</h2>
+        <p><a href="mailto:hello@example.com">hello@example.com</a></p>
+    </footer>
+    <script src="api.js"></script>
+    <script src="cart.js"></script>
+    <script src="render-menu.js"></script>
+    <script src="filters.js"></script>
+    <script src="order-validation.js"></script>
+    <script src="menu-page.js"></script>
+</body>
+</html>

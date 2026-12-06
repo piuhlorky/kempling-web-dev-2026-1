@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <!-- задаём ширину страницы и масштаб на телефоне -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Собрать ланч</title>
+    <!-- подключаем шрифт и стили страницы -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;700&amp;display=swap">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="menu.css">
+</head>
+<body>
+    <header>
+        <h1>Ланч в офис — обеды с доставкой</h1>
+        <nav>
+            <a href="index.html">Главная</a>
+            <!-- отмечаем текущую страницу -->
+            <a href="menu.html" class="active" aria-current="page">Собрать ланч</a>
+            <a href="#contacts">Контакты</a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- ПЯТЬ ДОСТУПНЫХ КОМБИНАЦИЙ ЛАНЧА -->
+        <section class="combo-section">
+            <h2>Доступные для заказа комбо</h2>
+            <div class="combo-grid">
+                <!-- вариант 1 -->
+                <div class="combo">
+                    <div class="combo-dish">
+                        <img src="icons/soup.png" alt="">
+                        <span>Суп</span>
+                    </div>
+                    <div class="combo-dish">
+                        <img src="icons/main.png" alt="">
+                        <span>Главное блюдо</span>
+                    </div>
+                    <div class="combo-dish">
+                        <img src="icons/salad.png" alt="">
+                        <span>Салат</span>
+                    </div>
+                    <div class="combo-dish">
+                        <img src="icons/drink.png" alt="">
+                        <span>Напиток</span>
+                    </div>
+                </div>
+
+                <!-- вариант 2 -->
+                <div class="combo">
+                    <div class="combo-dish">
+                        <img src="icons/soup.png" alt="">
+                        <span>Суп</span>
+                    </div>
+                    <div class="combo-dish">
+                        <img src="icons/main.png" alt="">
+                        <span>Главное блюдо</span>
+                    </div>
+                    <div class="combo-dish">
+                        <img src="icons/drink.png" alt="">
+                        <span>Напиток</span>
+                    </div>
+                </div>
+
+                <!-- вариант 3 -->
+                <div class="combo">
+                    <div class="combo-dish">
+                        <img src="icons/soup.png" alt="">
+                        <span>Суп</span>
+                    </div>
+                    <div class="combo-dish">
+                        <img src="icons/salad.png" alt="">
+                        <span>Салат</span>
+                    </div>
+                    <div class="combo-dish">
+                        <img src="icons/drink.png" alt="">
+                        <span>Напиток</span>
+                    </div>
+                </div>
+
+                <!-- вариант 4 -->
+                <div class="combo">
+                    <div class="combo-dish">
+                        <img src="icons/main.png" alt="">
+                        <span>Главное блюдо</span>
+                    </div>
+                    <div class="combo-dish">
+                        <img src="icons/salad.png" alt="">
+                        <span>Салат</span>
+                    </div>
+                    <div class="combo-dish">
+                        <img src="icons/drink.png" alt="">
+                        <span>Напиток</span>
+                    </div>
+                </div>
+
+                <!-- вариант 5 -->
+                <div class="combo">
+                    <div class="combo-dish">
+                        <img src="icons/main.png" alt="">
+                        <span>Главное блюдо</span>
+                    </div>
+                    <div class="combo-dish">
+                        <img src="icons/drink.png" alt="">
+                        <span>Напиток</span>
+                    </div>
+                </div>
+
+                <!-- ДЕСЕРТ МОЖНО ДОБАВИТЬ К ЛЮБОМУ КОМБО -->
+                <div class="combo">
+                    <div class="combo-dish">
+                        <img src="icons/dessert.png" alt="">
+                        <span>Десерт</span>
+                        <small>Можно добавить к любому заказу</small>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- СОСТОЯНИЕ ЗАГРУЗКИ МЕНЮ -->
+        <p id="menu-status" role="status">Загружаем меню…</p>
+
+        <section>
+            <h2>Выберите суп</h2>
+
+            <!-- КНОПКИ ФИЛЬТРОВ -->
+            <!-- data-kind - тип блюда, data-category - раздел меню -->
+            <div class="filters" data-category="soup">
+                <button type="button" data-kind="fish">рыбный</button>
+                <button type="button" data-kind="meat">мясной</button>
+                <button type="button" data-kind="veg">вегетарианский</button>
+            </div>
+
+            <!-- сюда скрипт вставит супы -->
+            <div class="dish-grid" id="soup-grid"></div>
+        </section>
+
+        <section>
+            <h2>Выберите главное блюдо</h2>
+
+            <!-- фильтры главных блюд -->
+            <div class="filters" data-category="main">
+                <button type="button" data-kind="fish">рыбное</button>
+                <button type="button" data-kind="meat">мясное</button>
+                <button type="button" data-kind="veg">вегетарианское</button>
+            </div>
+
+            <!-- сюда скрипт вставит главные блюда -->
+            <div class="dish-grid" id="main-grid"></div>
+        </section>
+
+        <!-- НОВЫЕ РАЗДЕЛЫ МЕНЮ -->
+        <section>
+            <h2>Выберите салат или стартер</h2>
+
+            <div class="filters" data-category="starter">
+                <button type="button" data-kind="fish">рыбный</button>
+                <button type="button" data-kind="meat">мясной</button>
+                <button type="button" data-kind="veg">вегетарианский</button>
+            </div>
+
+            <div class="dish-grid" id="starter-grid"></div>
+        </section>
+
+        <section>
+            <h2>Выберите напиток</h2>
+
+            <!-- фильтры напитков -->
+            <div class="filters" data-category="drink">
+                <button type="button" data-kind="cold">холодный</button>
+                <button type="button" data-kind="hot">горячий</button>
+            </div>
+
+            <!-- сюда скрипт вставит напитки -->
+            <div class="dish-grid" id="drink-grid"></div>
+        </section>
+
+        <section>
+            <h2>Выберите десерт</h2>
+
+            <div class="filters" data-category="dessert">
+                <button type="button" data-kind="small">маленькая порция</button>
+                <button type="button" data-kind="medium">средняя порция</button>
+                <button type="button" data-kind="large">большая порция</button>
+            </div>
+
+            <div class="dish-grid" id="dessert-grid"></div>
+        </section>
+    </main>
+
+    <!-- ФОРМА ЗАКАЗА -->
+    <section class="order-section">
+        <h2>Оформить заказ</h2>
+
+        <!-- action - куда отправлять форму, method - как -->
+        <form action="https://httpbin.org/post" method="post">
+            <!-- блок с содержимым заказа -->
+            <div class="order-details">
+                <h3>Ваш заказ</h3>
+
+                <!-- надпись для пустого заказа -->
+                <p id="empty-order">Ничего не выбрано</p>
+
+                <!-- скрипт покажет блок после выбора блюда -->
+                <div id="selected-dishes" hidden>
+                    <h4>Суп</h4>
+                    <p id="selected-soup">Блюдо не выбрано</p>
+
+                    <h4>Главное блюдо</h4>
+                    <p id="selected-main">Блюдо не выбрано</p>
+
+                    <h4>Салат или стартер</h4>
+                    <p id="selected-starter">Блюдо не выбрано</p>
+
+                    <h4>Напиток</h4>
+                    <p id="selected-drink">Напиток не выбран</p>
+
+                    <h4>Десерт</h4>
+                    <p id="selected-dessert">Блюдо не выбрано</p>
+                </div>
+
+                <!-- сумму показываем после первого выбора -->
+                <div id="order-total" hidden>
+                    <h4>Стоимость заказа</h4>
+                    <p id="total-price">0 ₽</p>
+                </div>
+
+                <!-- СКРЫТЫЕ ПОЛЯ ДЛЯ ОТПРАВКИ ЗАКАЗА -->
+                <input type="hidden" id="soup" name="soup">
+                <input type="hidden" id="main-dish" name="main_dish">
+                <input type="hidden" id="starter" name="starter">
+                <input type="hidden" id="drink" name="drink">
+                <input type="hidden" id="dessert" name="dessert">
+
+                <label for="order-comment">Комментарий к заказу</label>
+                <textarea id="order-comment" name="comment" rows="4"></textarea>
+            </div>
+
+            <div class="customer-details">
+                <h3>Ваши данные</h3>
+                <label for="customer-name">Имя</label>
+                <input type="text" id="customer-name" name="name" required>
+
+                <label for="customer-email">Email</label>
+                <input type="email" id="customer-email" name="email" required>
+                <input type="checkbox" id="subscribe" name="subscribe" value="yes" checked>
+                <label for="subscribe">Подписаться на рассылку</label>
+                <label for="customer-phone">Телефон</label>
+                <input type="tel" id="customer-phone" name="phone" required>
+
+                <label for="delivery-address">Адрес доставки</label>
+                <input type="text" id="delivery-address" name="address" required>
+                <fieldset>
+                    <legend>Когда доставить?</legend>
+
+                    <input type="radio" id="delivery-asap" name="delivery_type" value="asap" required>
+                    <label for="delivery-asap">Как можно скорее</label>
+
+                    <input type="radio" id="delivery-scheduled" name="delivery_type" value="scheduled">
+                    <label for="delivery-scheduled">К указанному времени</label>
+                </fieldset>
+
+                <label for="delivery-time">Время доставки</label>
+                <input type="time" id="delivery-time" name="delivery_time" min="07:00" max="23:00" step="300">
+                <button type="reset">Сбросить</button>
+                <button type="submit" disabled>Оформить заказ</button>
+            </div>
+        </form>
+    </section>
+
+    <!-- цель ссылки «Контакты» -->
+    <footer id="contacts">
+        <h2>Контакты</h2>
+        <p><a href="mailto:hello@example.com">hello@example.com</a></p>
+    </footer>
+    <!-- загружаем меню с сервера после подключения всех функций -->
+    <script src="api.js"></script>
+    <!-- создаём карточки -->
+    <script src="render-menu.js"></script>
+    <!-- подключаем выбор блюд и подсчёт суммы -->
+    <script src="order.js"></script>
+    <!-- фильтры ищут уже созданные карточки -->
+    <script src="filters.js"></script>
+    <!-- проверка заказа использует выбор из order.js -->
+    <script src="order-validation.js"></script>
+    <script src="menu-page.js"></script>
+</body>
+</html>

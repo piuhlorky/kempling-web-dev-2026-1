@@ -1,0 +1,125 @@
+/* ФИРМЕННЫЕ ЦВЕТА ЛЕНДИНГА */
+.landing-page {
+    --lunch-ink: #1d2b23;
+    --lunch-red: #b63a24;
+    --lunch-cream: #fcf8ee;
+    --lunch-green: #224538;
+    --bs-body-font-family: "Golos Text", sans-serif;
+    background-color: var(--lunch-cream);
+    color: var(--lunch-ink);
+}
+
+.landing-header, .landing-footer {
+    border-block: 1px solid #e6dece;
+}
+
+.landing-brand {
+    color: var(--lunch-ink);
+    font-size: 1.35rem;
+    font-weight: 800;
+}
+
+.landing-brand span, .landing-kicker {
+    color: var(--lunch-red);
+}
+
+.landing-nav-link, .landing-email {
+    color: var(--lunch-green);
+}
+
+.landing-nav-link {
+    font-weight: 500;
+    text-decoration: none;
+}
+
+.landing-nav-link:hover, .landing-email:hover {
+    color: var(--lunch-red);
+    text-decoration: underline;
+}
+
+/* КНОПКИ BOOTSTRAP В ЦВЕТАХ САЙТА */
+.btn-lunch {
+    --bs-btn-color: #fff;
+    --bs-btn-bg: var(--lunch-red);
+    --bs-btn-border-color: var(--lunch-red);
+    --bs-btn-hover-color: #fff;
+    --bs-btn-hover-bg: #912c1b;
+    --bs-btn-hover-border-color: #912c1b;
+    --bs-btn-active-color: #fff;
+    --bs-btn-active-bg: #7e2819;
+    --bs-btn-active-border-color: #7e2819;
+}
+
+.btn-outline-lunch {
+    --bs-btn-color: var(--lunch-red);
+    --bs-btn-border-color: var(--lunch-red);
+    --bs-btn-hover-color: #fff;
+    --bs-btn-hover-bg: var(--lunch-red);
+    --bs-btn-hover-border-color: var(--lunch-red);
+    --bs-btn-active-color: #fff;
+    --bs-btn-active-bg: #912c1b;
+    --bs-btn-active-border-color: #912c1b;
+}
+
+.btn-lunch-light {
+    --bs-btn-color: var(--lunch-green);
+    --bs-btn-bg: var(--lunch-cream);
+    --bs-btn-border-color: var(--lunch-cream);
+    --bs-btn-hover-color: var(--lunch-green);
+    --bs-btn-hover-bg: #ebdec4;
+    --bs-btn-hover-border-color: #ebdec4;
+    --bs-btn-active-color: var(--lunch-green);
+    --bs-btn-active-bg: #e4d3b3;
+    --bs-btn-active-border-color: #e4d3b3;
+}
+
+/* ЗАГОЛОВОК И КАДРИРОВАНИЕ ФОТО НА РАЗНЫХ ЭКРАНАХ */
+.landing-kicker {
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+}
+
+.hero-title {
+    font-size: clamp(2.8rem, 6vw, 5.65rem);
+    line-height: 0.98;
+    letter-spacing: -0.07em;
+    font-weight: 800;
+}
+
+.hero-title span {
+    display: block;
+    color: var(--lunch-red);
+}
+
+.hero-description {
+    max-width: 33rem;
+    font-size: clamp(1.05rem, 1.6vw, 1.23rem);
+}
+
+.hero-image {
+    height: clamp(16rem, 39vw, 31rem);
+    object-fit: cover;
+    object-position: center;
+}
+
+.landing-heading {
+    font-size: clamp(1.9rem, 3.2vw, 3rem);
+    letter-spacing: -0.045em;
+    font-weight: 800;
+}
+
+.advantage, .feedback-box {
+    border: 1px solid #e6dece;
+    background-color: #fffcf6;
+}
+
+.advantage h3 {
+    color: var(--lunch-green);
+    font-weight: 700;
+}
+
+.landing-cta {
+    background-color: var(--lunch-green);
+    color: var(--lunch-cream);
+}
