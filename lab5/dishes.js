@@ -231,8 +231,8 @@ const dishes = [
         name: "Пахлава",
         price: 220,
         category: "dessert",
-        kind: "small",
-        count: "100 г",
+        kind: "medium",
+        count: "300 г",
         image: "desserts/baklava.jpg"
     },
     {
@@ -241,7 +241,7 @@ const dishes = [
         price: 240,
         category: "dessert",
         kind: "small",
-        count: "120 г",
+        count: "125 г",
         image: "desserts/checheesecake.jpg"
     },
     {
@@ -250,34 +250,34 @@ const dishes = [
         price: 260,
         category: "dessert",
         kind: "small",
-        count: "120 г",
+        count: "125 г",
         image: "desserts/chocolatecheesecake.jpg"
     },
     {
-        keyword: "two-donuts",
-        name: "Пончики, 2 шт.",
-        price: 210,
+        keyword: "six-donuts",
+        name: "Пончики, 6 шт.",
+        price: 650,
         category: "dessert",
-        kind: "medium",
-        count: "180 г",
+        kind: "large",
+        count: "700 г",
         image: "desserts/donuts.jpg"
     },
     {
         keyword: "three-donuts",
         name: "Пончики, 3 шт.",
-        price: 290,
+        price: 410,
         category: "dessert",
         kind: "medium",
-        count: "240 г",
+        count: "350 г",
         image: "desserts/donuts2.jpg"
     },
     {
         keyword: "chocolate-cake",
         name: "Шоколадный торт",
-        price: 360,
+        price: 270,
         category: "dessert",
-        kind: "large",
-        count: "300 г",
+        kind: "small",
+        count: "140 г",
         image: "desserts/chocolatecake.jpg"
     }
 ];
